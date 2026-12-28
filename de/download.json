@@ -1,5 +1,15 @@
 {
-  "postDownloadActionExecutor.zipExtraction/status": "Wird extrahiert...",
+  "postDownloadActionExecutor.zipExtraction/status": "Dateien werden extrahiert...",
+  "postDownloadActionExecutor.tarGzExtraction/status": "Dateien werden extrahiert...",
+  "postDownloadActionExecutor.runtimeIndexerTarGzExtraction/status": "Dateien werden extrahiert...",
+  "postDownloadActionExecutor.modifyModelData/status": "Modelldaten werden aktualisiert...",
+  "postDownloadActionExecutor.notification/status": "Benachrichtigung wird gesendet...",
+  "postDownloadActionExecutor.writeString/status": "Metadaten werden geschrieben...",
+  "postDownloadActionExecutor.updateSelectedBackendVersions/status": "Ausgewählte Version wird aktualisiert...",
+  "postDownloadActionExecutor.extensionPackAutoDeletion/status": "Nicht verwendete Erweiterungen werden gelöscht...",
+  "postDownloadActionExecutor.pluginInstall/status": "Plugin wird installiert...",
+  "postDownloadActionExecutor.pluginUninstall/status": "Plugin wird deinstalliert...",
+  "postDownloadActionExecutor.wslVendorLibInstallation/status": "Wird in WSL installiert...",
   "finalizing": "Download wird abgeschlossen... (dies kann einen Moment dauern)",
   "noOptions": "Keine kompatiblen Optionen zum Download verfügbar",
 
@@ -7,17 +17,27 @@
   "deeplink/confirmation/subtitle": "{{modelName}}",
   "deeplink/confirmation/selectRecommended": "Empfohlen auswählen",
   "deeplink/confirmation/selectOption": "Download-Option auswählen",
-  "deeplink/confirmation/recommendedOption": "Wahrscheinlich die beste Option für die meisten Benutzer",
+  "deeplink/confirmation/recommendedOption": "Für die meisten wahrscheinlich die beste Option",
   "deeplink/confirmation/downloadButton": "Herunterladen",
   "deeplink/confirmation/nevermindButton": "Abbrechen",
-  "deeplink/confirmation/modelPresent/title": "Hugging Face Modell gefunden ✅",
-  "deeplink/confirmation/modelPresent/body": "Gute Nachrichten! Diese Modelldatei ist bereits auf Ihrem lokalen Computer verfügbar.",
+  "deeplink/confirmation/modelPresent/title": "Hugging-Face-Modell gefunden ✅",
+  "deeplink/confirmation/modelPresent/body": "Gute Nachrichten! Diese Modelldatei ist bereits auf deinem lokalen Computer verfügbar.",
   "deeplink/confirmation/loadInChat": "{{ modelName }} in einem neuen Chat laden",
   "deeplink/error/modelNotFound/title": "Oh oh, wir konnten dieses Modell nicht finden",
-  "deeplink/error/modelNotFound/body": "Überprüfen Sie den Modellnamen und erwägen Sie, eine andere Download-Option auszuprobieren.",
-  "deeplink/actions/trySearching": "Versuchen Sie, nach {{modelName}} auf Hugging Face zu suchen",
+  "deeplink/error/modelNotFound/body": "Überprüfe den Modellnamen und erwäge, eine andere Download-Option auszuprobieren.",
+  "deeplink/actions/trySearching": "Versuche, nach {{modelName}} auf Hugging Face zu suchen",
 
   "downloadsPanel/title": "Downloads",
   "downloadsPanel/sectionTitle/ongoing": "Laufend",
-  "downloadsPanel/sectionTitle/completed": "Abgeschlossen"
+  "downloadsPanel/sectionTitle/completed": "Abgeschlossen",
+  "downloadsPanel": {
+    "reveal": {
+      "mac": "Im Finder anzeigen",
+      "mac/error": "Anzeigen im Finder fehlgeschlagen",
+      "nonMac": "Im Datei-Explorer anzeigen",
+      "nonMac/error": "Anzeigen im Datei-Explorer fehlgeschlagen"
+    },
+    "completed": "Download abgeschlossen",
+    "loadModel": "Modell laden"
+  }
 }

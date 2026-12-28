@@ -1,6 +1,7 @@
 {
   "settingsDialogTitle": "App-Einstellungen",
   "settingsDialogButtonTooltip": "App-Einstellungen",
+  "accountDialogButtonTooltip": "Konto",
 
   "settingsNewButtonPopover": {
     "primary": "App-Einstellungen befinden sich jetzt in der unteren rechten Ecke.",
@@ -17,7 +18,7 @@
   "downloadUpdate": "Update auf LM Studio {{version}}",
   "downloadBetaUpdate": "Update auf LM Studio Beta {{version}} (Build {{build}})",
   "downloadCompleted": "Download abgeschlossen!",
-  "updateDownloadComplete": "LM Studio Update ist bereit",
+  "updateDownloadComplete": "Das LM Studio-Update ist bereit",
   "updateDownloadFailed": "Update fehlgeschlagen!",
   "hasFinishedDownloading": "wurde heruntergeladen.",
   "yourCurrentVersion": "Deine aktuelle Version:",
@@ -31,7 +32,7 @@
   "appUpdatedToastTitle": "Aktualisiert auf {{title}}",
   "appUpdatedToastDescriptionPrefix": "Siehe die ",
   "AppUpdatedToastDescriptionReleaseNotes": "Versionshinweise",
-  "toolUseToastTitle": "Neu in Beta: Tool-Nutzung und Funktionsaufruf-API",
+  "toolUseToastTitle": "Neu in Beta: Toolverwendung und Funktionsaufruf-API",
   "toolUseToastDescription": "Drop-in-Ersatz für OpenAI Tool Use mit ausgewählten Modellen wie Llama 3.1/3.2, Mistral und Qwen.",
   "toolUseToastButtonText": "Gehe zur Entwicklerseite, um es auszuprobieren",
   "doItLater": "Ich mache es später",
@@ -48,6 +49,9 @@
   "sideButtonLabels": "Seitenleisten-Beschriftungen anzeigen",
   "showModelFileNames": "Meine Modelle: Immer den vollständigen Modell-Dateinamen anzeigen",
   "colorThemeLabel": "Farbschema",
+  "appNavigationBarPositionLabel": "Position der Navigationsleiste",
+  "appNavigationBarPositionTop": "Oben",
+  "appNavigationBarPositionLeft": "Links",
   "complexityLevelLabel": "Komplexitätsstufe der Benutzeroberfläche",
   "selectComplexityLevelPlaceholder": "Wähle eine Standard-Komplexitätsstufe für die Benutzeroberfläche",
   "userComplexityLevelLabel": "Benutzer",
@@ -56,7 +60,7 @@
   "chatSettingsLabel": "Chat-Einstellungen",
   "chat/alwaysShowPromptTemplate": "Prompt-Vorlage immer in der Chat-Seitenleiste anzeigen",
   "chat/highlightChatMessageOnHover": "Chat-Nachricht beim Überfahren mit der Maus hervorheben",
-  "chat/doubleClickMessageToEdit": "Doppelklicken Sie auf eine Chat-Nachricht, um sie zu bearbeiten",
+  "chat/doubleClickMessageToEdit": "Doppelklicke auf eine Chat-Nachricht, um sie zu bearbeiten",
 
   "chat/aiNaming/label": "KI-Chat-Benennung",
   "chat/aiNaming/mode/label": "KI-generierte Chat-Namen",
@@ -74,7 +78,7 @@
 
   "onboarding/blockTitle": "Onboarding-Hinweise",
   "onboarding/dismissedHints": "Verworfene Onboarding-Hinweise",
-  "onboarding/resetHintTooltip": "Klicken, um diesen Onboarding-Hinweis wieder zu aktivieren",
+  "onboarding/resetHintTooltip": "Klicke, um diesen Onboarding-Hinweis wieder zu aktivieren",
   "onboarding/resetAllHints": "Alle Onboarding-Hinweise zurücksetzen",
   "onboarding/noneDismissed": "Keine verworfenen Hinweise, derzeit werden alle Onboarding-Hilfestellungen angezeigt, bis sie verworfen werden",
 
@@ -91,6 +95,7 @@
   "changeLanguageLabel": "Sprache der App ändern (noch in Entwicklung)",
   "developerLabel": "Entwickler",
   "localServiceLabel": "Lokaler LLM-Dienst (Headless)",
+  "modelDefaultsLabel": "Modell-Standardwerte",
   "showExperimentalFeaturesLabel": "Experimentelle Funktionen anzeigen",
   "appFirstLoadLabel": "App-Erfahrung beim ersten Laden",
   "showDebugInfoBlocksInChatLabel": "Debug-Infoblöcke im Chat anzeigen",
@@ -101,22 +106,24 @@
   "backendDownloadNewUpdate": "Neuere Backends sind verfügbar!",
   "backendDownloadNewUpdateAction": "Zur Entwicklerseite gehen",
 
-  "backendDownloadChannel.label": "LM Studio Erweiterungspakete Download-Kanal",
+  "backendDownloadChannel.label": "Download-Kanal für LM Studio-Erweiterungspakete",
   "backendDownloadChannel.value.stable": "Stabil",
   "backendDownloadChannel.value.beta": "Beta",
   "backendDownloadChannel.value.latest": "Entwicklung",
   "backendDownloadChannel.shortLabel": "Runtime-Download-Kanal",
-  "backendDownloadChannel.hint": "Wählen Sie den Kanal aus, von dem die LM Studio Erweiterungspakete heruntergeladen werden sollen. \"{{stableName}}\" ist der empfohlene Kanal für die meisten Benutzer.",
+  "backendDownloadChannel.hint": "Wähle den Kanal aus, von dem LM Studio-Erweiterungspakete heruntergeladen werden sollen. \"{{stableName}}\" ist der für die meisten empfohlene Kanal.",
 
   "appUpdateChannel.label": "Update-Kanal",
   "appUpdateChannel.value.stable": "Stabil",
   "appUpdateChannel.value.beta": "Beta",
   "appUpdateChannel.value.alpha": "Alpha",
   "appUpdateChannel.shortLabel": "App-Update-Kanal",
-  "appUpdateChannel.hint": "Wählen Sie den Kanal aus, von dem LM Studio-App-Updates empfangen werden sollen. \"{{stableName}}\" ist der empfohlene Kanal für die meisten Benutzer.",
+  "appUpdateChannel.hint": "Wähle den Kanal aus, über den du LM Studio-App-Updates erhalten möchtest. \"{{stableName}}\" ist der für die meisten empfohlene Kanal.",
+  "autoFitMinContextLength.label": "Minimale AutoFit-Kontextlänge",
+  "autoFitMinContextLength.description": "AutoFit muss mindestens so viele Kontext-Token bereitstellen. Modelle, die dieses Minimum nicht erreichen, werden nicht geladen.",
 
   "modelLoadingGuardrails.label": "Modell-Ladeschutz",
-  "modelLoadingGuardrails.description": "Das Laden von Modellen über die Systemressourcengrenzen hinaus kann zu Systeminstabilität oder Einfrieren führen. Ladeschutz verhindert versehentliche Überlastung. Passen Sie diese Limits hier an, falls erforderlich, aber beachten Sie, dass das Laden von Modellen nahe der Systemgrenze die Stabilität verringern kann.",
+  "modelLoadingGuardrails.description": "Das Laden von Modellen über die Systemressourcengrenzen hinaus kann zu Systeminstabilität oder Einfrieren führen. Ladeschutz verhindert versehentliche Überlastung. Passe diese Limits hier an, falls erforderlich, aber beachte, dass das Laden von Modellen nahe der Systemgrenze die Stabilität verringern kann.",
   "modelLoadingGuardrails.value.off": "AUS (Nicht empfohlen)",
   "modelLoadingGuardrails.value.off/subTitle": "Keine Vorkehrungen gegen Systemüberlastung",
   "modelLoadingGuardrails.value.off/detail": "Details zu 'AUS'",
@@ -130,19 +137,21 @@
   "modelLoadingGuardrails.value.high/subTitle": "Starke Vorkehrungen gegen Systemüberlastung",
   "modelLoadingGuardrails.value.high/detail": "Details zu 'Streng'",
   "modelLoadingGuardrails.value.custom": "Benutzerdefiniert",
-  "modelLoadingGuardrails.value.custom/subTitle": "Legen Sie Ihr eigenes Limit für die maximale Modellgröße fest, die geladen werden kann",
+  "modelLoadingGuardrails.value.custom/subTitle": "Lege dein eigenes Limit für die maximale Modellgröße fest, die geladen werden kann",
   "modelLoadingGuardrails.value.custom/detail": "Details zu 'Benutzerdefiniert'",
   "modelLoadingGuardrails.custom.label": "Speicherlimit: ",
   "modelLoadingGuardrails.custom.unitGB": "GB",
-  "modelLoadingGuardrails.custom.description": "Legen Sie ein benutzerdefiniertes Speicherlimit für das Laden von Modellen fest. Modelle werden nicht geladen, wenn dieses Limit überschritten wird.",
+  "modelLoadingGuardrails.custom.description": "Lege ein benutzerdefiniertes Speicherlimit für das Laden von Modellen fest. Modelle werden nicht geladen, wenn dieses Limit überschritten wird.",
+  "modelLoadingGuardrails.alwaysAllowLoadAnyway": "(Nicht empfohlen) 'Trotzdem laden' immer erlauben, ohne Alt/Option gedrückt zu halten",
 
   "experimentalLoadPresets": "Unterstützung für Modellladekonfigurationen in Voreinstellungen aktivieren",
   "experimentalLoadPresets.description": "Ob Voreinstellungen Modellladekonfigurationen enthalten dürfen. Diese Funktion ist experimentell und wir freuen uns über Feedback.",
 
   "unloadPreviousJITModelOnLoad": "JIT-Modelle automatisch entfernen: Sicherstellen, dass zu jedem Zeitpunkt höchstens 1 Modell über JIT geladen ist (entlädt vorheriges Modell)",
+  "autoDeleteExtensionPacks": "Am längsten nicht verwendete Runtime-Erweiterungspakete automatisch löschen",
   "autoUpdateExtensionPacks": "Ausgewählte Runtime-Erweiterungspakete automatisch aktualisieren",
   "useHFProxy.label": "LM Studios Hugging Face Proxy verwenden",
-  "useHFProxy.hint": "Verwenden Sie LM Studios Hugging Face Proxy zum Suchen und Herunterladen von Modellen. Dies kann Benutzern helfen, die Probleme beim direkten Zugriff auf Hugging Face haben.",
+  "useHFProxy.hint": "Verwende den Hugging Face Proxy von LM Studio zum Suchen und Herunterladen von Modellen. Das kann helfen, wenn du Probleme beim direkten Zugriff auf Hugging Face hast.",
   "separateReasoningContentInResponses": "Gegebenenfalls `reasoning_content` und `content` in API-Antworten trennen",
   "separateReasoningContentInResponses/hint": "Diese Einstellung funktioniert nur für 'Reasoning'-Modelle wie DeepSeek R1, seine destillierten Varianten und andere Modelle, die CoT in `<think>`- und `</think>`-Tags erzeugen.",
 
@@ -151,7 +160,7 @@
 
   "enableLocalService": "Lokalen LLM-Dienst aktivieren",
   "enableLocalService.subtitle": "LM Studios LLM-Server verwenden, ohne die LM Studio-Anwendung geöffnet halten zu müssen",
-  "enableLocalService.description": "Wenn aktiviert, wird der LM Studio Local LLM Service beim Start gestartet. Das Schließen von LM Studio lässt den Local LLM Service ebenfalls im System-Tray laufen.",
+  "enableLocalService.description": "Wenn aktiviert, wird der lokale LLM-Dienst von LM Studio beim Systemstart gestartet. Auch nach dem Schließen von LM Studio läuft der lokale LLM-Dienst im System-Tray weiter.",
 
   "expandConfigsOnClick": "Konfigurationen durch Klicken erweitern, anstatt durch Hover",
 
@@ -163,21 +172,44 @@
     "inProgress": "Chats werden migriert...",
     "hint": {
       "primary": "Wir haben die interne Datenstruktur für Chats ab Version 0.3.0 überarbeitet, um Funktionen wie Multi-Version-Chatnachrichten zu unterstützen. Um ältere Chats in der App anzuzeigen, müssen sie in das neue Format migriert werden.",
-      "details": "Der Migrationsprozess wird Ihre alten Chats NICHT löschen, sondern eine Kopie im neuen Format erstellen.",
-      "footer": "Sie können weiterhin über ältere Versionen von LM Studio auf Ihre alten Chats zugreifen. Aktuell werden Bilder nicht automatisch migriert."
+      "details": "Der Migrationsprozess wird deine alten Chats NICHT löschen, sondern eine Kopie im neuen Format erstellen.",
+      "footer": "Du kannst weiterhin über ältere Versionen von LM Studio auf deine alten Chats zugreifen. Aktuell werden Bilder nicht automatisch migriert."
     },
     "hasBetterHint": {
-      "primary": "Wir haben den Chat-Migrator verbessert, seit Sie Ihre alten Chats migriert haben. Möchten Sie ihn erneut ausführen?",
-      "details": "Der Migrationsprozess erstellt einen neuen Ordner für die neu migrierten Chats. Ihre alten Chats bleiben unberührt.",
-      "footer": "Sie können weiterhin über ältere Versionen von LM Studio auf Ihre alten Chats zugreifen. Aktuell werden Bilder nicht automatisch migriert."
+      "primary": "Wir haben den Chat-Migrator verbessert, seit du deine alten Chats migriert hast. Möchtest du ihn erneut ausführen?",
+      "details": "Der Migrationsprozess erstellt einen neuen Ordner für die neu migrierten Chats. Deine alten Chats bleiben unberührt.",
+      "footer": "Du kannst weiterhin über ältere Versionen von LM Studio auf deine alten Chats zugreifen. Aktuell werden Bilder nicht automatisch migriert."
     },
     "success": "Chats erfolgreich migriert!",
     "success_one": "1 Chat erfolgreich migriert",
     "success_other": "{{count}} Chats erfolgreich migriert",
     "showInstructionsButton": "Anweisungen anzeigen",
     "footerCardText": "Chats aus früheren Versionen von LM Studio müssen migriert werden, um in dieser Version genutzt werden zu können.",
-    "hasBetterFooterCardText": "Wir haben den Chat-Migrator verbessert, seit Sie Ihre alten Chats migriert haben. Sie können den Migrationsprozess erneut ausführen. (Wir erstellen einen neuen Ordner für die neu migrierten Chats.)",
+    "hasBetterFooterCardText": "Wir haben den Chat-Migrator verbessert, seit du deine alten Chats migriert hast. Du kannst die Migration erneut ausführen. (Wir erstellen einen neuen Ordner für die neu migrierten Chats.)",
     "dismissConfirm": "Verwerfen",
     "dismissConfirmDescription": "Die Chat-Migration kann jederzeit in den Einstellungen durchgeführt werden"
+  },
+  "toolConfirmation": {
+    "label": "Bestätigung von Tool-Aufrufen",
+    "neverAsk": {
+      "label": "Vor dem Ausführen eines Tools nie nach einer Bestätigung fragen (NICHT EMPFOHLEN)",
+      "hint": "Deaktiviert die Bestätigungen vor dem Ausführen eines Tools. Dies wird nicht empfohlen.",
+      "warnTitle": "Bist du sicher?",
+      "warnDescription": "Das Deaktivieren der Bestätigung von Tool-Aufrufen ist gefährlich. Wenn eines deiner Plugins ein Tool bereitstellt, das destruktive Aktionen ausführen kann (z. B. Befehle ausführen, Dateien löschen, überschreiben oder hochladen), kann das Modell dies ohne jede Bestätigung tun. Du kannst Bestätigungen jederzeit für einzelne Tools oder einzelne Plugins deaktivieren. Das Aktivieren dieser Option wird NICHT empfohlen. Bitte sei vorsichtig.",
+      "warnButton": "Ich verstehe die Risiken"
+    }
+  },
+  "defaultContextLength": {
+    "label": "Standard-Kontextlänge",
+    "maxTitle": "Modellmaximum",
+    "customTitle": "Benutzerdefinierter Wert",
+    "maxSubtitle": "Die maximale Kontextlänge verwenden, die das jeweilige Modell unterstützt.",
+    "customSubtitle": "Lege die Standard-Kontextlänge für das Laden neuer Modelle fest. Wenn die maximal unterstützte Kontextlänge des Modells niedriger ist, wird dieser niedrigere Wert verwendet.",
+    "invalidNaNError": "Ungültiger Wert für die Kontextlänge. {{value}} wird verwendet",
+    "invalidRangeError": "Ungültiger Wert für die Kontextlänge. Er muss zwischen 1 und 2^30 liegen. {{value}} wird verwendet",
+    "largeContextWarning": "Je höher die Kontextlänge, desto mehr Speicher benötigt das Modell. Wenn du unsicher bist, ändere den Standardwert nicht"
+  },
+  "jitTTL": {
+    "subtitle": "Per JIT geladene Modelle werden automatisch entladen, nachdem sie für die angegebene Dauer im Leerlauf waren."
   }
 }

@@ -1,21 +1,21 @@
 {
   "tabs/server": "Lokaler Server",
-  "tabs/extensions": "LM-Laufzeiten",
-  "loadSettings/title": "Einstellungen laden",
-  "modelSettings/placeholder": "Wählen Sie ein Modell aus, um es zu konfigurieren",
+  "tabs/extensions": "LM Runtimes",
+  "loadSettings/title": "Ladeeinstellungen",
+  "modelSettings/placeholder": "Kein Modell ausgewählt",
 
   "loadedModels/noModels": "Keine Modelle geladen",
 
   "serverOptions/title": "Serveroptionen",
   "serverOptions/configurableTitle": "Konfigurierbare Optionen",
-  "serverOptions/port/hint": "Legen Sie fest, welchen Netzwerkport der lokale Server verwenden soll. Standardmäßig verwendet LM Studio den Port 1234. Sie müssen diesen möglicherweise ändern, wenn der Port bereits verwendet wird.",
+  "serverOptions/port/hint": "Lege fest, welchen Netzwerkport der lokale Server verwenden soll. Standardmäßig verwendet LM Studio den Port 1234. Du musst diesen möglicherweise ändern, wenn der Port bereits verwendet wird.",
   "serverOptions/port/subtitle": "Der Port, auf dem gelauscht wird",
   "serverOptions/autostart/title": "Server automatisch starten",
-  "serverOptions/autostart/hint": "Starten Sie den lokalen LLM-Server von LM Studio automatisch beim Start der App oder des Dienstes",
+  "serverOptions/autostart/hint": "Startet den lokalen LLM-Server von LM Studio automatisch beim Start der App oder des Dienstes",
   "serverOptions/port/integerWarning": "Die Portnummer muss eine ganze Zahl sein",
   "serverOptions/port/invalidPortWarning": "Der Port muss zwischen 1 und 65535 liegen",
   "serverOptions/cors/title": "CORS aktivieren",
-  "serverOptions/cors/hint1": "Wenn Sie CORS (Cross-Origin Resource Sharing) aktivieren, können Websites, die Sie besuchen, Anfragen an den LM Studio-Server senden.",
+  "serverOptions/cors/hint1": "Wenn du CORS (Cross-Origin Resource Sharing) aktivierst, können von dir besuchte Websites Anfragen an den LM Studio-Server senden.",
   "serverOptions/cors/hint2": "CORS kann erforderlich sein, wenn Anfragen von einer Webseite oder einer VS Code-/anderen Erweiterung gesendet werden.",
   "serverOptions/cors/subtitle": "Cross-Origin-Anfragen zulassen",
   "serverOptions/network/title": "Im lokalen Netzwerk bereitstellen",
@@ -27,11 +27,15 @@
   "serverOptions/contentLogging/title": "Prompts und Antworten protokollieren",
   "serverOptions/contentLogging/subtitle": "Einstellungen für die lokale Anfrage-/Antwortprotokollierung",
   "serverOptions/contentLogging/hint": "Ob Prompts und/oder die Antwort in der lokalen Serverprotokolldatei protokolliert werden sollen.",
+  "serverOptions/redactContent/title": "Inhalte schwärzen",
+  "serverOptions/redactContent/hint": "Wenn aktiviert, werden sensible Daten wie der Inhalt von Anfragen und Antworten nicht protokolliert.",
+  "serverOptions/logIncomingTokens/title": "Eingehende Token protokollieren",
+  "serverOptions/logIncomingTokens/hint": "Ob jedes Token während der Generierung protokolliert werden soll.",
   "serverOptions/fileLoggingMode/title": "Dateiprotokollierungsmodus",
   "serverOptions/fileLoggingMode/off/title": "AUS",
   "serverOptions/fileLoggingMode/off/hint": "Keine Protokolldateien erstellen",
   "serverOptions/fileLoggingMode/succinct/title": "Prägnant",
-  "serverOptions/fileLoggingMode/succinct/hint": "Protokollieren Sie denselben Inhalt wie in der Konsole. Lange Anfragen werden gekürzt.",
+  "serverOptions/fileLoggingMode/succinct/hint": "Protokolliert denselben Inhalt wie die Konsole. Lange Anfragen werden gekürzt.",
   "serverOptions/fileLoggingMode/full/title": "Vollständig",
   "serverOptions/fileLoggingMode/full/hint": "Lange Anfragen nicht kürzen.",
   "serverOptions/jitModelLoading/title": "Just-in-Time-Modellladen",
@@ -42,44 +46,57 @@
   "serverOptions/jitModelLoadingTTL/ttl/label": "Maximale Leerlauf-TTL",
   "serverOptions/jitModelLoadingTTL/ttl/unit": "Minuten",
   "serverOptions/unloadPreviousJITModelOnLoad/title": "Nur das letzte JIT-geladene Modell behalten",
-  "serverOptions/unloadPreviousJITModelOnLoad/hint": "Stellen Sie sicher, dass zu jedem Zeitpunkt höchstens 1 Modell über JIT geladen ist (entlädt das vorherige Modell)",
+  "serverOptions/unloadPreviousJITModelOnLoad/hint": "Stellt sicher, dass zu jedem Zeitpunkt höchstens 1 Modell über JIT geladen ist (entlädt das vorherige Modell)",
+  "serverOptions/allowMcp/title": "Remote-MCP zulassen",
+  "serverOptions/allowMcp/hint": "Erlaubt die Verwendung von MCPs, die nicht in deiner mcp.json stehen. Diese MCP-Verbindungen sind temporär und bestehen nur für die Dauer der Anfrage. Derzeit werden nur Remote-MCPs unterstützt.",
+  "serverOptions/allowMcp/mode/off": "Aus",
+  "serverOptions/allowMcp/mode/off/hint": "Serveranfragen dürfen MCP nicht verwenden",
+  "serverOptions/allowMcp/mode/remote": "Remote",
+  "serverOptions/allowMcp/mode/remote/hint": "Verbindungen zu Remote-MCP-Servern zulassen",
+  "serverOptions/start/error": "Server konnte nicht gestartet werden",
+  "serverOptions/stop/error": "Server konnte nicht gestoppt werden",
 
   "serverLogs/scrollToBottom": "Zum Ende springen",
   "serverLogs/clearLogs": "Protokolle löschen ({{shortcut}})",
   "serverLogs/openLogsFolder": "Serverprotokollordner öffnen",
 
-  "runtimeSettings/title": "Laufzeiteinstellungen",
-  "runtimeSettings/chooseRuntime/title": "Standardauswahl",
-  "runtimeSettings/chooseRuntime/description": "Wählen Sie eine Standardlaufzeit für jedes Modellformat aus",
-  "runtimeSettings/chooseRuntime/showAllVersions/label": "Alle Laufzeiten anzeigen",
-  "runtimeSettings/chooseRuntime/showAllVersions/hint": "Standardmäßig zeigt LM Studio nur die neueste Version jeder kompatiblen Laufzeit an. Aktivieren Sie diese Option, um alle verfügbaren Laufzeiten anzuzeigen.",
-  "runtimeSettings/chooseRuntime/select/placeholder": "Wählen Sie eine Laufzeit aus",
+  "runtimeSettings/title": "Runtime-Einstellungen",
+  "runtimeSettings/chooseRuntime/title": "Auswahl",
+  "runtimeSettings/chooseRuntime/description": "Wähle für jedes Modellformat eine Engine aus",
+  "runtimeSettings/chooseRuntime/showAllVersions/label": "Alle Erweiterungspakete anzeigen",
+  "runtimeSettings/chooseRuntime/showAllVersions/hint": "Standardmäßig zeigt LM Studio nur die neueste Version jedes Erweiterungspakets an. Aktiviere diese Option, um alle verfügbaren Erweiterungspakete anzuzeigen.",
+  "runtimeSettings/chooseRuntime/select/placeholder": "Engine auswählen",
+  "runtimeSettings/chooseFrameworks/title": "Frameworks",
+  "runtimeSettings/chooseFrameworks/description": "Wähle für jede Funktion ein Framework aus",
+  "runtimeSettings/chooseFramework/documentParser/builtIn/label": "Integrierter Parser",
+  "runtimeSettings/chooseFramework/documentParser/select/label": "Dokumentenparser",
+  "runtimeSettings/chooseFramework/documentParser/select/placeholder": "Dokumentenparser auswählen",
 
   "runtimeOptions/uninstall": "Deinstallieren",
   "runtimeOptions/uninstallDialog/title": "{{runtimeName}} deinstallieren?",
-  "runtimeOptions/uninstallDialog/body": "Durch das Deinstallieren dieser Laufzeit wird sie vom System entfernt. Diese Aktion ist unwiderruflich.",
+  "runtimeOptions/uninstallDialog/body": "Durch das Deinstallieren dieser Runtime wird sie vom System entfernt. Diese Aktion ist unwiderruflich.",
   "runtimeOptions/uninstallDialog/body/caveats": "Einige Dateien können möglicherweise erst nach einem Neustart von LM Studio entfernt werden.",
-  "runtimeOptions/uninstallDialog/error": "Laufzeit konnte nicht deinstalliert werden",
+  "runtimeOptions/uninstallDialog/error": "Runtime konnte nicht deinstalliert werden",
   "runtimeOptions/uninstallDialog/confirm": "Fortfahren und deinstallieren",
   "runtimeOptions/uninstallDialog/cancel": "Abbrechen",
-  "runtimeOptions/noCompatibleRuntimes": "Keine kompatiblen Laufzeiten gefunden",
-  "runtimeOptions/downloadIncompatibleRuntime": "Diese Laufzeit wurde als inkompatibel mit Ihrem Computer eingestuft. Sie wird höchstwahrscheinlich nicht funktionieren.",
-  "runtimeOptions/noRuntimes": "Keine Laufzeiten gefunden",
+  "runtimeOptions/noCompatibleRuntimes": "Keine kompatiblen Runtimes gefunden",
+  "runtimeOptions/downloadIncompatibleRuntime": "Diese Runtime wurde als inkompatibel mit deinem Computer eingestuft. Sie wird höchstwahrscheinlich nicht funktionieren.",
+  "runtimeOptions/noRuntimes": "Keine Runtimes gefunden",
 
   "runtimes": {
-    "manageLMRuntimes": "LM-Laufzeiten verwalten",
-    "includeOlderRuntimeVersions": "Ältere Laufzeitversionen einschließen",
+    "manageLMRuntimes": "LM Runtime verwalten",
+    "includeOlderRuntimeVersions": "Ältere Versionen einschließen",
     "dismiss": "Verwerfen",
     "updateAvailableToast": {
-      "title": "LM-Laufzeit-Update verfügbar!"
+      "title": "LM Runtime-Update verfügbar!"
     },
     "updatedToast": {
-      "title": " ✅ LM-Laufzeit aktualisiert: {{runtime}} → {{version}}",
-      "preferencesUpdated": "Neu geladene {{compatibilityTypes}}-Modelle verwenden die aktualisierte Laufzeit."
+      "title": " ✅ LM Runtime aktualisiert: {{runtime}} → {{version}}",
+      "preferencesUpdated": "Neu geladene {{compatibilityTypes}}-Modelle verwenden die aktualisierte Runtime."
     },
-    "noAvx2ErrorMessage": "Alle LM-Laufzeiten erfordern derzeit eine CPU mit AVX2-Unterstützung",
+    "noAvx2ErrorMessage": "Alle LM Runtimes erfordern derzeit eine CPU mit AVX2-Unterstützung",
     "downloadableRuntimes": {
-      "runtimeExtensionPacks": "Laufzeit-Erweiterungspakete",
+      "runtimeExtensionPacks": "Runtime-Erweiterungspakete",
       "refresh": "Aktualisieren",
       "refreshing": "Wird aktualisiert...",
       "filterSegment": {
@@ -94,7 +111,7 @@
     },
     "installedRuntimes": {
       "manage": {
-        "title": "Aktive Laufzeiten verwalten"
+        "title": "Aktive Runtimes verwalten"
       },
       "dropdownOptions": {
         "installedVersions": "Versionen verwalten",
@@ -121,10 +138,10 @@
   "inferenceParams/noParams": "Für diesen Modelltyp sind keine konfigurierbaren Inferenzparameter verfügbar",
 
   "quickDocs": {
-    "tabChipTitle": "Kurzdokumentation",
-    "newToolUsePopover": "Codeausschnitte sind jetzt hier in der \"Kurzdokumentation\" verfügbar. Klicken Sie hier, um mit der Toolverwendung zu beginnen!",
-    "newToolUsePopoverTitle": "📚 Kurzdokumentation",
-    "learnMore": "ℹ️ 👾 Um mehr über die lokalen Serverendpunkte von LM Studio zu erfahren, besuchen Sie die [Dokumentation](https://lmstudio.ai/docs).",
+    "tabChipTitle": "Entwicklerdokumentation",
+    "newToolUsePopover": "Codebeispiele findest du jetzt hier in der \"Entwicklerdokumentation\". Klicke hier, um mit der Toolverwendung zu beginnen!",
+    "newToolUsePopoverTitle": "📚 Entwicklerdokumentation",
+    "learnMore": "ℹ️ 👾 Um mehr über die lokalen Serverendpunkte von LM Studio zu erfahren, besuche die [Dokumentation](https://lmstudio.ai/docs).",
     "helloWorld": {
       "title": "Hallo Welt!"
     },
@@ -144,25 +161,34 @@
       "title": "Toolverwendung",
       "tab": {
         "saveAsPythonFile": "Als Python-Datei speichern",
-        "runTheScript": "Führen Sie das Skript aus:",
-        "savePythonFileCopyPaste": "Als Python-Datei speichern für einen Kopier- und Einfügebefehl"
+        "runTheScript": "Führe das Skript aus:",
+        "savePythonFileCopyPaste": "Als Python-Datei speichern, um einen Befehl zum Kopieren und Einfügen zu erhalten"
       }
     },
     "newBadge": "Neu"
   },
 
-  "endpoints/openaiCompatRest/title": "Unterstützte Endpunkte (OpenAI-ähnlich)",
+  "endpoints/openaiCompatRest/title": "Unterstützte Endpunkte{{extra}}",
+  "endpoints/openaiCompatRest/segmentedLabel": "OpenAI-ähnlich",
   "endpoints/openaiCompatRest/getModels": "Die aktuell geladenen Modelle auflisten",
-  "endpoints/openaiCompatRest/postCompletions": "Textvervollständigungsmodus. Sagen Sie das/die nächste(n) Token(s) für einen gegebenen Prompt voraus. Hinweis: OpenAI betrachtet diesen Endpunkt als 'veraltet'.",
-  "endpoints/openaiCompatRest/postChatCompletions": "Chat-Vervollständigungen. Senden Sie einen Chatverlauf an das Modell, um die nächste Assistentenantwort vorherzusagen",
-  "endpoints/openaiCompatRest/postEmbeddings": "Texteinbettung. Generieren Sie Texteinbettungen für eine gegebene Texteingabe. Akzeptiert eine Zeichenfolge oder ein Array von Zeichenfolgen.",
+  "endpoints/openaiCompatRest/postCompletions": "Textvervollständigungsmodus. Sagt für einen gegebenen Prompt die nächsten Token voraus. Hinweis: OpenAI betrachtet diesen Endpunkt als 'veraltet'.",
+  "endpoints/openaiCompatRest/postChatCompletions": "Chat-Vervollständigungen. Sende einen Chatverlauf an das Modell, um die nächste Assistentenantwort vorherzusagen",
+  "endpoints/openaiCompatRest/postEmbeddings": "Texteinbettung. Generiere Texteinbettungen für eine gegebene Texteingabe. Akzeptiert eine Zeichenfolge oder ein Array von Zeichenfolgen.",
+  "endpoints/openaiCompatRest/postResponses": "Erweiterte Schnittstelle zum Generieren von Modellantworten. Erstelle zustandsbehaftete Interaktionen, indem du die ID einer vorherigen Antwort als Eingabe für die nächste übergibst.",
+  "endpoints/lmStudioRest/segmentedLabel": "LM Studio",
+  "endpoints/lmStudioRestV1/getModels": "Verfügbare Modelle auflisten",
+  "endpoints/lmStudioRestV1/postModelsLoad": "Ein Modell mit Optionen laden",
+  "endpoints/lmStudioRestV1/postModelsDownload": "Ein Modell herunterladen",
+  "endpoints/lmStudioRestV1/postChat": "Mit einem Modell chatten. Unterstützt zustandsbehaftete Unterhaltungen über mehrere Runden und MCP",
+  "endpoints/lmStudioRestV1/getModelsDownloadStatus": "Status eines Modell-Downloads abrufen",
+  "endpoints/anthropicCompatRest/segmentedLabel": "Anthropic-kompatibel",
 
   "model.createVirtualModelFromInstance": "Einstellungen als neues virtuelles Modell speichern",
   "model.createVirtualModelFromInstance/error": "Einstellungen konnten nicht als neues virtuelles Modell gespeichert werden",
 
   "model": {
     "toolUseSectionTitle": "Toolverwendung",
-    "toolUseDescription": "Dieses Modell wurde erkannt, um für die Toolverwendung trainiert worden zu sein\n\nÖffnen Sie die <custom-link>Kurzdokumentation</custom-link> für weitere Informationen"
+    "toolUseDescription": "Dieses Modell wurde offenbar für die Toolverwendung trainiert\n\nWeitere Informationen findest du in der <custom-link>Entwicklerdokumentation</custom-link>"
   },
 
   "apiConfigOptions/title": "API-Konfiguration"

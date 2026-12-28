@@ -1,13 +1,13 @@
 {
   "pageTitle": "Meine Modelle",
   "filterModels.placeholder": "Modelle filtern...",
-  "aggregate_one": "Sie haben {{count}} lokales Modell, das {{size}} Speicherplatz belegt.",
-  "aggregate_other": "Sie haben {{count}} lokale Modelle, die {{size}} Speicherplatz belegen.",
+  "aggregate_one": "Du hast {{count}} lokales Modell, das {{size}} Speicherplatz belegt.",
+  "aggregate_other": "Du hast {{count}} lokale Modelle, die {{size}} Speicherplatz belegen.",
 
-  "noModels.title": "Ihre lokalen Modelle werden hier angezeigt.",
-  "noModels.discoverButtonText.prefix": "Klicken Sie auf die Schaltfläche",
-  "noModels.discoverButtonText.suffix": "in der linken Seitenleiste, um interessante LLMs zum Herunterladen zu entdecken.",
-  "noModels.discoverModelsPrompt": "Gehen Sie und erkunden Sie einige lokale LLMs!",
+  "noModels.title": "Deine lokalen Modelle werden hier angezeigt.",
+  "noModels.discoverButtonText.prefix": "Klicke auf die Schaltfläche",
+  "noModels.discoverButtonText.suffix": ", um Modelle zum Herunterladen zu finden.",
+  "noModels.discoverModelsPrompt": "Geh und erkunde einige lokale LLMs!",
 
   "modelsTable.arch/label": "Arch",
   "modelsTable.params/label": "Params",
@@ -25,8 +25,9 @@
   "action.model.delete": "Löschen",
   "action.model.delete.full": "Modell löschen",
   "action.model.delete.confirmation/title": "{{name}} löschen",
-  "action.model.delete.confirmation/description": "Sind Sie sicher? Dadurch werden alle mit diesem Modell verbundenen Dateien dauerhaft von Ihrem Computer gelöscht. Diese Aktion ist unwiderruflich.",
+  "action.model.delete.confirmation/description": "Bist du sicher? Dadurch werden alle mit diesem Modell verbundenen Dateien dauerhaft von deinem Computer gelöscht. Diese Aktion ist unwiderruflich.",
   "action.model.delete.confirmation/confirm": "Löschen",
+  "action.model.delete/error": "Modell konnte nicht gelöscht werden",
 
   "action.createVirtual": "Voreinstellung erstellen",
   "action.createVirtual.details/title": "Eine Voreinstellung erstellen",
@@ -43,6 +44,7 @@
   "loader.model.bundled": "Gebündelt",
   "action.cancel": "Abbrechen",
   "indexingOngoing": "Modelle werden indiziert... Dies kann einige Sekunden dauern",
+  "indexingPageLoaderText": "Modelle werden indiziert...",
   "index/error_one": "Fehler beim Indizieren des folgenden Ordners:",
   "index/error_other": "Fehler beim Indizieren der folgenden Ordner:",
   "badModels/title_one": "Fehler beim Indizieren des folgenden Modells:",
@@ -53,13 +55,20 @@
   "unresolvedVirtualModels/title_other": "Fehler beim Auflösen der folgenden virtuellen Modelle:",
   "unresolvedVirtualModels.missingModel": "Ein abhängiges Modell fehlt: {{missing}}. Abhängigkeitspfad:\n{{chain}}",
   "unresolvedVirtualModels.circular": "Zirkuläre Abhängigkeit erkannt.",
+  "unresolvedVirtualModels.fix": "Beheben",
+  "unresolvedVirtualModels.revealInExplorer": "Im Explorer anzeigen",
+  "unresolvedVirtualModels.revealInFinder": "Im Finder anzeigen",
+  "unresolvedVirtualModels.reveal/error": "Anzeigen fehlgeschlagen",
 
   "modelsDirectory": "Modellverzeichnis",
   "modelsDirectory.change": "Ändern...",
+  "modelsDirectory.change/error": "Modellverzeichnis konnte nicht geändert werden",
   "modelsDirectory.reset": "Auf Standardpfad zurücksetzen",
   "modelsDirectory.reveal.mac": "Im Finder anzeigen",
   "modelsDirectory.reveal.nonMac": "Im Datei-Explorer öffnen",
-  "modelsDirectory.forceReindex": "Aktualisieren",
+  "modelsDirectory.reveal.mac/error": "Öffnen im Finder fehlgeschlagen",
+  "modelsDirectory.reveal.nonMac/error": "Öffnen im Datei-Explorer fehlgeschlagen",
+  "modelsDirectory.forceReindex": "Modellliste aktualisieren",
   "loadState/loaded": "Geladen",
   "loadState/loading": "Wird geladen",
   "loadState/unloaded": "Entladen",
@@ -74,6 +83,15 @@
   "contextMenu/copyModelDefaultIdentifier": "Standardkennung kopieren",
   "contextMenu/showRawMetadata": "Rohmetadaten anzeigen",
   "contextMenu/openOnHuggingFace": "Auf Hugging Face öffnen",
+  "contextMenu": {
+    "showOnWeb": "Im Web anzeigen",
+    "pullLatest": {
+      "label": "Neueste Version abrufen",
+      "checking": "Suche nach Updates...",
+      "upToDate": "Auf dem neuesten Stand",
+      "error": "Suche nach Updates fehlgeschlagen"
+    }
+  },
   "tooltip/moreActions": "Weitere Aktionen",
   "tooltip/getInfo": "Info abrufen",
   "tooltip/editModelDefaultConfig": "Standardkonfiguration des Modells bearbeiten",
@@ -87,7 +105,39 @@
   "loader.action.load": "Modell laden",
   "loader.action.clearChanges": "Änderungen löschen",
   "loader.action.cancel": "Abbrechen",
-  "loader.info.clickOnModelToLoad": "Klicken Sie auf ein Modell, um es zu laden",
-  "loader.info.configureLoadParameters": "Konfigurieren Sie die Modellladeparameter",
-  "loader.info.activeGeneratorWarning": "Sie verwenden ein Plugin mit einem benutzerdefinierten Generator. Ihr aktuell geladenes Modell wird möglicherweise unter diesem Plugin angewendet oder nicht, abhängig von der Implementierung des Generators"
+  "loader.info.clickOnModelToLoad": "Klicke auf ein Modell, um es zu laden",
+  "loader.info.configureLoadParameters": "Konfiguriere die Modellladeparameter",
+  "loader.info.activeGeneratorWarning": "Du verwendest ein Plugin mit einem benutzerdefinierten Generator. Dein aktuell geladenes Modell wird möglicherweise unter diesem Plugin angewendet oder nicht, abhängig von der Implementierung des Generators",
+  "loader.guardrails.estimatedMemoryUsage": "Geschätzte Speichernutzung",
+  "loader.guardrails.total": "Gesamt",
+  "loader.guardrails.gpu": "GPU",
+  "loader.guardrails.unavailable": "Für dieses Modell ist keine Speicherschätzung verfügbar",
+  "loader.guardrails.notEnoughResources": "Nicht genügend Ressourcen, um das Modell mit den aktuellen Einstellungen zu laden",
+  "loader.guardrails.notEnoughResources/options": "Optionen",
+  "loader.guardrails.notEnoughResources.moreInfoSection.appearsNotEnoughMemory": "Dein System verfügt anscheinend nicht über genügend Speicher, um dieses Modell zu laden.",
+  "loader.guardrails.notEnoughResources.moreInfoSection.ifYouBelieveThisIsIncorrect": "Du kannst den Modell-Ladeschutz in den Einstellungen anpassen oder <altOptionKey /> gedrückt halten, um das Modell trotzdem zu laden.",
+  "loader.guardrails.notEnoughResources.moreInfoSection.warning": "Das Laden eines zu großen Modells kann dein System überlasten und zum Einfrieren bringen.",
+  "loader.guardrails.notEnoughResources.alwaysAllowLoadAnyway": "(Nicht empfohlen) 'Trotzdem laden' immer erlauben, ohne Alt/Option gedrückt zu halten",
+  "virtual": {
+    "local": {
+      "create": "Virtuelles Modell erstellen",
+      "title": "Lokales virtuelles Modell erstellen",
+      "description": "Erstelle ein virtuelles Modell, indem du ein Modell mit einer Reihe von Konfigurationen bündelst. Die zugrunde liegenden Gewichte werden nicht dupliziert.",
+      "modelKey.label": "Modellschlüssel",
+      "modelKey.placeholder": "Eindeutigen Modellschlüssel eingeben",
+      "modelKey.normalized": "Dein Modellschlüssel wird normalisiert zu: {{normalized}}",
+      "baseModel.label": "Basismodell",
+      "baseModel.placeholder": "Basismodell auswählen",
+      "baseModel.empty": "Lade ein Modell herunter, um es als Basismodell zu verwenden",
+      "next": "Weiter",
+      "confirm": "Erstellen",
+      "error": "Virtuelles Modell konnte nicht erstellt werden"
+    },
+    "altsSelect": {
+      "title": "Modellquelle wechseln",
+      "resetButton": "Auf Standard zurücksetzen",
+      "description": "Für dieses Modell sind mehrere Quelldateien verfügbar.",
+      "trigger": "Varianten"
+    }
+  }
 }

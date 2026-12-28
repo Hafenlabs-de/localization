@@ -7,10 +7,10 @@
       "badge": "Ressourcen extrahieren"
     },
     "performingBackendHardwareSurvey": {
-      "badge": "Laufzeitkompatibilitäten prüfen"
+      "badge": "Runtime-Kompatibilitäten prüfen"
     },
     "indexingRuntimes": {
-      "badge": "Laufzeiten indizieren"
+      "badge": "Runtimes indizieren"
     },
     "indexingModels": {
       "badge": "Modelle indizieren"
@@ -25,14 +25,247 @@
   "auth": {
     "prompt": "Bei LM Studio Hub anmelden",
     "authError": "Authentifizierung fehlgeschlagen",
-    "noAccount": "Sie haben noch kein Konto?",
+    "noAccount": "Du hast noch kein Konto?",
     "signUp": "Registrieren",
     "havingTrouble": "Probleme?",
     "retry": "Wiederholen"
   },
   "artifacts": {
-    "fetchError": "Artefakte konnten nicht abgerufen werden"
+    "fetchError": "Artefakte konnten nicht abgerufen werden",
+    "organizationVisible": "Für die Organisation sichtbar"
   },
   "incompatible": "Inkompatibel",
-  "compatible": "Kompatibel"
+  "compatible": "Kompatibel",
+  "public": "Öffentlich",
+  "private": "Privat",
+  "yes": "Ja",
+  "no": "Nein",
+  "go": "Los",
+  "proceedWithEllipsis": "Fortfahren...",
+  "proceed": "Fortfahren",
+  "inProgress": "In Bearbeitung...",
+  "failed": "Fehlgeschlagen",
+  "pending": "Ausstehend",
+  "doneWithExclamation": "Fertig!",
+  "done": "Fertig",
+  "beta": "Beta",
+  "complete": {
+    "completeWithEllipsis": "Abschließen...",
+    "complete": "Abschließen",
+    "completingWithEllipsis": "Wird abgeschlossen...",
+    "completing": "Wird abgeschlossen",
+    "completedWithExclamation": "Abgeschlossen!",
+    "completed": "Abgeschlossen"
+  },
+  "cancel": {
+    "cancelWithEllipsis": "Abbrechen...",
+    "cancel": "Abbrechen",
+    "cancelingWithEllipsis": "Wird abgebrochen...",
+    "canceling": "Wird abgebrochen",
+    "canceled": "Abgebrochen"
+  },
+  "next": {
+    "nextWithEllipsis": "Weiter...",
+    "next": "Weiter"
+  },
+  "back": {
+    "backWithEllipsis": "Zurück...",
+    "back": "Zurück"
+  },
+  "close": {
+    "closeWithEllipsis": "Schließen...",
+    "close": "Schließen",
+    "closingWithEllipsis": "Wird geschlossen...",
+    "closing": "Wird geschlossen",
+    "closedWithExclamation": "Geschlossen!",
+    "closed": "Geschlossen"
+  },
+  "delete": {
+    "deleteWithEllipsis": "Löschen...",
+    "delete": "Löschen",
+    "deletingWithEllipsis": "Wird gelöscht...",
+    "deleting": "Wird gelöscht",
+    "deletedWithExclamation": "Gelöscht!",
+    "deleted": "Gelöscht"
+  },
+  "retry": {
+    "retryWithEllipsis": "Wiederholen...",
+    "retry": "Wiederholen",
+    "retryingWithEllipsis": "Wird wiederholt...",
+    "retrying": "Wird wiederholt"
+  },
+  "refresh": {
+    "refreshWithEllipsis": "Aktualisieren...",
+    "refresh": "Aktualisieren",
+    "refreshingWithEllipsis": "Wird aktualisiert...",
+    "refreshing": "Wird aktualisiert",
+    "refreshedWithExclamation": "Aktualisiert!",
+    "refreshed": "Aktualisiert"
+  },
+  "confirm": {
+    "confirm": "Bestätigen",
+    "confirmingWithEllipsis": "Wird bestätigt...",
+    "confirming": "Wird bestätigt",
+    "confirmedWithExclamation": "Bestätigt!",
+    "confirmed": "Bestätigt"
+  },
+  "copy": {
+    "copyWithEllipsis": "Kopieren...",
+    "copy": "Kopieren",
+    "copyingWithEllipsis": "Wird kopiert...",
+    "copying": "Wird kopiert",
+    "copiedWithExclamation": "Kopiert!",
+    "copied": "Kopiert"
+  },
+  "edit": {
+    "editWithEllipsis": "Bearbeiten...",
+    "edit": "Bearbeiten",
+    "editingWithEllipsis": "Wird bearbeitet...",
+    "editing": "Wird bearbeitet",
+    "editedWithExclamation": "Bearbeitet!",
+    "edited": "Bearbeitet"
+  },
+  "load": {
+    "loadWithEllipsis": "Laden...",
+    "load": "Laden",
+    "loadingWithEllipsis": "Wird geladen...",
+    "loading": "Wird geladen",
+    "loadedWithExclamation": "Geladen!",
+    "loaded": "Geladen"
+  },
+  "save": {
+    "saveWithEllipsis": "Speichern...",
+    "save": "Speichern",
+    "savingWithEllipsis": "Wird gespeichert...",
+    "saving": "Wird gespeichert",
+    "savedWithExclamation": "Gespeichert!",
+    "saved": "Gespeichert"
+  },
+  "saveAs": {
+    "saveAsWithEllipsis": "Speichern unter...",
+    "saveAs": "Speichern unter"
+  },
+  "saveAsNew": {
+    "saveAsNewWithEllipsis": "Als neu speichern...",
+    "saveAsNew": "Als neu speichern"
+  },
+  "search": {
+    "searchWithEllipsis": "Suchen...",
+    "search": "Suchen",
+    "searchingWithEllipsis": "Suche läuft...",
+    "searching": "Suche läuft"
+  },
+  "update": {
+    "updateWithEllipsis": "Aktualisieren...",
+    "update": "Aktualisieren",
+    "updatingWithEllipsis": "Wird aktualisiert...",
+    "updating": "Wird aktualisiert",
+    "updatedWithExclamation": "Aktualisiert!",
+    "updated": "Aktualisiert"
+  },
+  "create": {
+    "createWithEllipsis": "Erstellen...",
+    "create": "Erstellen",
+    "creatingWithEllipsis": "Wird erstellt...",
+    "creating": "Wird erstellt",
+    "createdWithExclamation": "Erstellt!",
+    "created": "Erstellt"
+  },
+  "reset": {
+    "resetWithEllipsis": "Zurücksetzen...",
+    "reset": "Zurücksetzen",
+    "resettingWithEllipsis": "Wird zurückgesetzt...",
+    "resetting": "Wird zurückgesetzt"
+  },
+  "pause": {
+    "pause": "Pausieren",
+    "pausingWithEllipsis": "Wird pausiert...",
+    "pausing": "Wird pausiert",
+    "paused": "Pausiert"
+  },
+  "download": {
+    "download": "Herunterladen",
+    "downloadingWithEllipsis": "Wird heruntergeladen...",
+    "downloading": "Wird heruntergeladen",
+    "downloadedWithExclamation": "Heruntergeladen!",
+    "downloaded": "Heruntergeladen"
+  },
+  "upload": {
+    "uploadWithEllipsis": "Hochladen...",
+    "upload": "Hochladen",
+    "uploadingWithEllipsis": "Wird hochgeladen...",
+    "uploading": "Wird hochgeladen",
+    "uploadedWithExclamation": "Hochgeladen!",
+    "uploaded": "Hochgeladen"
+  },
+  "remove": {
+    "removeWithEllipsis": "Entfernen...",
+    "remove": "Entfernen",
+    "removingWithEllipsis": "Wird entfernt...",
+    "removing": "Wird entfernt",
+    "removedWithExclamation": "Entfernt!",
+    "removed": "Entfernt"
+  },
+  "uninstall": {
+    "uninstallWithEllipsis": "Deinstallieren...",
+    "uninstall": "Deinstallieren",
+    "uninstallingWithEllipsis": "Wird deinstalliert...",
+    "uninstalling": "Wird deinstalliert",
+    "uninstalledWithExclamation": "Deinstalliert!",
+    "uninstalled": "Deinstalliert"
+  },
+  "resume": {
+    "resumeWithEllipsis": "Fortsetzen...",
+    "resume": "Fortsetzen",
+    "resumingWithEllipsis": "Wird fortgesetzt...",
+    "resuming": "Wird fortgesetzt"
+  },
+  "start": {
+    "startWithEllipsis": "Starten...",
+    "start": "Starten",
+    "startingWithEllipsis": "Wird gestartet...",
+    "starting": "Wird gestartet",
+    "started": "Gestartet"
+  },
+  "stop": {
+    "stopWithEllipsis": "Stoppen...",
+    "stop": "Stoppen",
+    "stoppingWithEllipsis": "Wird gestoppt...",
+    "stopping": "Wird gestoppt",
+    "stoppedWithExclamation": "Gestoppt!",
+    "stopped": "Gestoppt"
+  },
+  "import": {
+    "importWithEllipsis": "Importieren...",
+    "import": "Importieren",
+    "importingWithEllipsis": "Wird importiert...",
+    "importing": "Wird importiert",
+    "importedWithExclamation": "Importiert!",
+    "imported": "Importiert"
+  },
+  "letsGo": {
+    "letsGo": "Los geht's",
+    "letsGoWithEllipsis": "Los geht's...",
+    "letsGoWithExclamation": "Los geht's!"
+  },
+  "run": {
+    "runWithEllipsis": "Ausführen...",
+    "run": "Ausführen",
+    "runningWithEllipsis": "Wird ausgeführt...",
+    "running": "Wird ausgeführt"
+  },
+  "configure": {
+    "configureWithEllipsis": "Konfigurieren...",
+    "configure": "Konfigurieren",
+    "configuringWithEllipsis": "Wird konfiguriert...",
+    "configured": "Konfiguriert"
+  },
+  "publish": {
+    "publishWithEllipsis": "Veröffentlichen...",
+    "publish": "Veröffentlichen",
+    "publishingWithEllipsis": "Wird veröffentlicht...",
+    "publishing": "Wird veröffentlicht",
+    "publishedWithExclamation": "Veröffentlicht!",
+    "published": "Veröffentlicht"
+  }
 }
