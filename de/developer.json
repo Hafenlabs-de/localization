@@ -34,11 +34,11 @@
   "serverOptions/fileLoggingMode/title": "Dateiprotokollierungsmodus",
   "serverOptions/fileLoggingMode/off/title": "AUS",
   "serverOptions/fileLoggingMode/off/hint": "Keine Protokolldateien erstellen",
-  "serverOptions/fileLoggingMode/succinct/title": "Prägnant",
+  "serverOptions/fileLoggingMode/succinct/title": "Kompakt",
   "serverOptions/fileLoggingMode/succinct/hint": "Protokolliert denselben Inhalt wie die Konsole. Lange Anfragen werden gekürzt.",
   "serverOptions/fileLoggingMode/full/title": "Vollständig",
   "serverOptions/fileLoggingMode/full/hint": "Lange Anfragen nicht kürzen.",
-  "serverOptions/jitModelLoading/title": "Just-in-Time-Modellladen",
+  "serverOptions/jitModelLoading/title": "Just-in-Time-Laden von Modellen",
   "serverOptions/jitModelLoading/hint": "Wenn aktiviert und eine Anfrage ein nicht geladenes Modell angibt, wird es automatisch geladen und verwendet. Außerdem enthält der Endpunkt \"/v1/models\" auch Modelle, die noch nicht geladen sind.",
   "serverOptions/loadModel/error": "Modell konnte nicht geladen werden",
   "serverOptions/jitModelLoadingTTL/title": "Nicht verwendete JIT-geladene Modelle automatisch entladen",
@@ -86,7 +86,7 @@
   "runtimes": {
     "manageLMRuntimes": "LM Runtime verwalten",
     "includeOlderRuntimeVersions": "Ältere Versionen einschließen",
-    "dismiss": "Verwerfen",
+    "dismiss": "Schließen",
     "updateAvailableToast": {
       "title": "LM Runtime-Update verfügbar!"
     },

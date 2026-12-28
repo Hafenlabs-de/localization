@@ -4,22 +4,22 @@
   "filter.noMatches": "Keine Übereinstimmungen",
   "longRunningTask": {
     "unbundlingDependencies": {
-      "badge": "Ressourcen extrahieren"
+      "badge": "Ressourcen werden extrahiert"
     },
     "performingBackendHardwareSurvey": {
-      "badge": "Runtime-Kompatibilitäten prüfen"
+      "badge": "Runtime-Kompatibilität wird geprüft"
     },
     "indexingRuntimes": {
-      "badge": "Runtimes indizieren"
+      "badge": "Runtimes werden indiziert"
     },
     "indexingModels": {
-      "badge": "Modelle indizieren"
+      "badge": "Modelle werden indiziert"
     },
     "authenticating": {
-      "badge": "Authentifizieren"
+      "badge": "Wird authentifiziert"
     },
     "autoUpdatingExtensionPack": {
-      "badge": "Erweiterungspaket aktualisieren ({{name}} v{{version}})"
+      "badge": "Erweiterungspaket wird aktualisiert ({{name}} v{{version}})"
     }
   },
   "auth": {

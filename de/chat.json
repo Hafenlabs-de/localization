@@ -24,8 +24,8 @@
   "unnamedChat": "Unbenannter Chat",
   "emptyFolder": "Ordner ist leer",
 
-  "tokenCount": "Token-Zähler",
-  "messageTokenCount": "Eingabetoken-Zähler",
+  "tokenCount": "Token-Anzahl",
+  "messageTokenCount": "Anzahl der Eingabetoken",
   "tokenCount/hint": "Die Anzahl der Token in dieser Nachricht. Gezählt mit dem Tokenizer des aktuell ausgewählten Modells.\n\nErfordert, dass das Modell geladen ist.",
   "messageTokenCount/hint": "Die Anzahl der Token in dieser Nachricht. Gezählt mit dem Tokenizer des aktuell ausgewählten Modells. \n\nBeinhaltet **KEINE** Schätzung der Token in Dateianhängen.",
 
@@ -64,7 +64,7 @@
   "actions/clearLastUsedModel/error": "Zuletzt verwendetes Modell konnte nicht zurückgesetzt werden.",
   "actions/continueCurrentModel": "Aktuelles Modell verwenden",
   "actions/continueCurrentModel/tooltip": "Aktuelles Modell: {{currentModel}}",
-  "actions/changeToLastUsedModel": "Lade {{lastModel}}",
+  "actions/changeToLastUsedModel": "{{lastModel}} laden",
   "actions/changeToLastUsedModel/error": "Fehler beim Wechseln zum zuletzt verwendeten Modell.",
   "actions/changeToLastUsedModel/tooltip": "Du hast beim letzten Senden einer Nachricht in diesem Chat ein anderes Modell verwendet. Klicke, um das aktuell ausgewählte Modell ({{currentModel}}) zu entladen und das zuletzt in diesem Chat verwendete Modell zu laden:\n\n{{lastModel}}",
   "actions/switchToLastUsedModel": "Zu {{lastModel}} wechseln",
@@ -124,7 +124,7 @@
   "retrieval/actions/clickToExpand": "Klicke, um Zwischenschritte anzuzeigen",
   "retrieval/actions/clickToCollapse": "Klicke, um Zwischenschritte zu verbergen",
 
-  "style": "Aussehen",
+  "style": "Darstellung",
 
   "style/viewMode/markdown": "Markdown",
   "style/viewMode/plaintext": "Klartext",
@@ -142,17 +142,17 @@
 
   "style/debugBlocks/label": "Debug-Info-Blöcke anzeigen",
 
-  "style/thinkingUI/label": "Reasoning-Blöcke standardmäßig erweitern",
+  "style/thinkingUI/label": "Reasoning-Blöcke standardmäßig ausklappen",
   "style/chatFullWidth/label": "Chat-Container auf Fensterbreite erweitern",
   "style/chatUtilityMenusShowLabel/label": "Beschriftungen der Chat-Werkzeugmenüs anzeigen",
 
   "messageBlocks": {
-    "expandBlockTooltip": "Inhalt erweitern",
-    "collapseBlockTooltip": "Inhalt reduzieren",
+    "expandBlockTooltip": "Inhalt ausklappen",
+    "collapseBlockTooltip": "Inhalt einklappen",
     "debug": {
       "label": "DEBUG-INFO",
-      "collapseTooltip": "Debug-Info-Block reduzieren",
-      "expandTooltip": "Debug-Info-Block erweitern"
+      "collapseTooltip": "Debug-Info-Block einklappen",
+      "expandTooltip": "Debug-Info-Block ausklappen"
     }
   },
   "chatTabOptions/clearAllMessages": "Alle Nachrichten löschen...",
@@ -207,11 +207,11 @@
       "runTheFollowing": "Um dein Plugin auszuführen, öffne ein Terminal und gib Folgendes ein",
       "pushTo": "Teile dein Plugin mit anderen, indem du es an den Hub überträgst (optional)",
       "createdSuccessfully": "Plugin erfolgreich erstellt",
-      "creatingPlugin": "Erstelle Plugin...",
+      "creatingPlugin": "Plugin wird erstellt...",
       "projectFilesTitle": "Projektdateien",
       "buttons": {
         "documentation": "Dokumentation",
-        "dismiss": "Verwerfen",
+        "dismiss": "Schließen",
         "publish": "Veröffentlichen",
         "openInZed": "In Zed öffnen",
         "openInVscode": "In VS Code öffnen",

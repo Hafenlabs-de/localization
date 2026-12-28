@@ -7,7 +7,7 @@
   "noModels.title": "Deine lokalen Modelle werden hier angezeigt.",
   "noModels.discoverButtonText.prefix": "Klicke auf die Schaltfläche",
   "noModels.discoverButtonText.suffix": ", um Modelle zum Herunterladen zu finden.",
-  "noModels.discoverModelsPrompt": "Geh und erkunde einige lokale LLMs!",
+  "noModels.discoverModelsPrompt": "Entdecke ein paar lokale LLMs!",
 
   "modelsTable.arch/label": "Arch",
   "modelsTable.params/label": "Params",
@@ -107,7 +107,7 @@
   "loader.action.cancel": "Abbrechen",
   "loader.info.clickOnModelToLoad": "Klicke auf ein Modell, um es zu laden",
   "loader.info.configureLoadParameters": "Konfiguriere die Modellladeparameter",
-  "loader.info.activeGeneratorWarning": "Du verwendest ein Plugin mit einem benutzerdefinierten Generator. Dein aktuell geladenes Modell wird möglicherweise unter diesem Plugin angewendet oder nicht, abhängig von der Implementierung des Generators",
+  "loader.info.activeGeneratorWarning": "Du verwendest ein Plugin mit einem eigenen Generator. Ob dein aktuell geladenes Modell mit diesem Plugin verwendet wird, hängt von der Implementierung des Generators ab",
   "loader.guardrails.estimatedMemoryUsage": "Geschätzte Speichernutzung",
   "loader.guardrails.total": "Gesamt",
   "loader.guardrails.gpu": "GPU",

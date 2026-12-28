@@ -26,7 +26,7 @@
   "downloadLabel": "Jetzt aktualisieren",
   "downloadLabel/Linux": "Update herunterladen",
   "cancelDownloadLabel": "Abbrechen",
-  "downloadingUpdate": "Lade {{item}} herunter...",
+  "downloadingUpdate": "{{item}} wird heruntergeladen...",
   "updateDownloaded": "Die App muss neu gestartet werden, um das Update anzuwenden",
   "restartAppToUpdate": "App neu starten, um das Update anzuwenden",
   "appUpdatedToastTitle": "Aktualisiert auf {{title}}",
@@ -77,12 +77,12 @@
   "chat/keyboardShortcuts/sendMessage": "um eine Nachricht zu senden",
 
   "onboarding/blockTitle": "Onboarding-Hinweise",
-  "onboarding/dismissedHints": "Verworfene Onboarding-Hinweise",
+  "onboarding/dismissedHints": "Ausgeblendete Onboarding-Hinweise",
   "onboarding/resetHintTooltip": "Klicke, um diesen Onboarding-Hinweis wieder zu aktivieren",
   "onboarding/resetAllHints": "Alle Onboarding-Hinweise zurücksetzen",
-  "onboarding/noneDismissed": "Keine verworfenen Hinweise, derzeit werden alle Onboarding-Hilfestellungen angezeigt, bis sie verworfen werden",
+  "onboarding/noneDismissed": "Keine ausgeblendeten Hinweise. Derzeit werden alle Onboarding-Hinweise angezeigt, bis sie ausgeblendet werden",
 
-  "firstTimeExperienceLabel": "Chat-Erfahrung beim ersten Mal",
+  "firstTimeExperienceLabel": "Einführung beim ersten Chat",
   "firstTimeExperienceMarkCompletedLabel": "Als abgeschlossen markieren",
   "firstTimeExperienceResetLabel": "Zurücksetzen",
   "showPromptSuggestionsLabel": "Vorschläge für Prompts anzeigen, wenn ein neuer Chat erstellt wird",
@@ -97,7 +97,7 @@
   "localServiceLabel": "Lokaler LLM-Dienst (Headless)",
   "modelDefaultsLabel": "Modell-Standardwerte",
   "showExperimentalFeaturesLabel": "Experimentelle Funktionen anzeigen",
-  "appFirstLoadLabel": "App-Erfahrung beim ersten Laden",
+  "appFirstLoadLabel": "Einführung beim ersten App-Start",
   "showDebugInfoBlocksInChatLabel": "Debug-Infoblöcke im Chat anzeigen",
   "autoLoadBundledLLMLabel": "Beim Start automatisch ein mitgeliefertes LLM-Modell laden",
   "showReleaseNotes": "Versionshinweise anzeigen",
@@ -127,9 +127,9 @@
   "modelLoadingGuardrails.value.off": "AUS (Nicht empfohlen)",
   "modelLoadingGuardrails.value.off/subTitle": "Keine Vorkehrungen gegen Systemüberlastung",
   "modelLoadingGuardrails.value.off/detail": "Details zu 'AUS'",
-  "modelLoadingGuardrails.value.low": "Entspannt",
+  "modelLoadingGuardrails.value.low": "Locker",
   "modelLoadingGuardrails.value.low/subTitle": "Leichte Vorkehrungen gegen Systemüberlastung",
-  "modelLoadingGuardrails.value.low/detail": "Details zu 'Entspannt'",
+  "modelLoadingGuardrails.value.low/detail": "Details zu 'Locker'",
   "modelLoadingGuardrails.value.medium": "Ausgewogen",
   "modelLoadingGuardrails.value.medium/subTitle": "Moderate Vorkehrungen gegen Systemüberlastung",
   "modelLoadingGuardrails.value.medium/detail": "Details zu 'Ausgewogen'",
@@ -162,7 +162,7 @@
   "enableLocalService.subtitle": "LM Studios LLM-Server verwenden, ohne die LM Studio-Anwendung geöffnet halten zu müssen",
   "enableLocalService.description": "Wenn aktiviert, wird der lokale LLM-Dienst von LM Studio beim Systemstart gestartet. Auch nach dem Schließen von LM Studio läuft der lokale LLM-Dienst im System-Tray weiter.",
 
-  "expandConfigsOnClick": "Konfigurationen durch Klicken erweitern, anstatt durch Hover",
+  "expandConfigsOnClick": "Konfigurationen per Klick statt beim Überfahren mit der Maus ausklappen",
 
   "migrateChats": {
     "label": "Chats vor Version 0.3.0 migrieren",
@@ -186,7 +186,7 @@
     "showInstructionsButton": "Anweisungen anzeigen",
     "footerCardText": "Chats aus früheren Versionen von LM Studio müssen migriert werden, um in dieser Version genutzt werden zu können.",
     "hasBetterFooterCardText": "Wir haben den Chat-Migrator verbessert, seit du deine alten Chats migriert hast. Du kannst die Migration erneut ausführen. (Wir erstellen einen neuen Ordner für die neu migrierten Chats.)",
-    "dismissConfirm": "Verwerfen",
+    "dismissConfirm": "Ausblenden",
     "dismissConfirmDescription": "Die Chat-Migration kann jederzeit in den Einstellungen durchgeführt werden"
   },
   "toolConfirmation": {
